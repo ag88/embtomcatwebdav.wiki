@@ -2,15 +2,17 @@
 
 ## Maven coordinates
 
-v0.3.3 is a rather major bugfix release, this release is released to maven central
-https://central.sonatype.com/artifact/io.github.ag88/embtomcatwebdav/0.3.3
+from v0.3.3 this is released to maven central.
+https://central.sonatype.com/artifact/io.github.ag88/embtomcatwebdav/0.3.4
 ```
 <dependency>
     <groupId>io.github.ag88</groupId>
     <artifactId>embtomcatwebdav</artifactId>
-    <version>0.3.3</version>
+    <version>0.3.4</version>
 </dependency>
 ```
+- v0.3.3 added runserverfork() method which lets apps embedding this to run the server in a standalone thread. By default, runserver() method blocks, apps embedding this can call runserverfork() instead.
+- v0.3.4 fixed a bug related to race conditions in isRunning() method and runserverfork()
 
 ## Embedding
 
