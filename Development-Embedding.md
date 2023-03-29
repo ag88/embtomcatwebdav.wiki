@@ -2,7 +2,7 @@
 
 ## Maven coordinates
 
-from v0.3.3 this is released to maven central.
+Since v0.3.3 this is released to maven central.
 https://central.sonatype.com/artifact/io.github.ag88/embtomcatwebdav/0.3.4
 ```
 <dependency>
