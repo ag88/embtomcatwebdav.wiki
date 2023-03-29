@@ -16,13 +16,14 @@ https://central.sonatype.com/artifact/io.github.ag88/embtomcatwebdav/0.3.3
 
 This app can be embedded, to see how this can be done, take a look at the unit tests in
 [src/test/java](src/test/java/io/github/ag88/embtomcatwebdav/WebDavServerTest.java).
-Basically, create a new [WebDavServer](src/main/java/io/github/ag88/embtomcatwebdav/WebDavServer.java)
+Basically, create a new [WebDavServer](https://github.com/ag88/embtomcatwebdav/blob/main/src/main/java/io/github/ag88/embtomcatwebdav/WebDAVServerThread.java)
 object, setup all the instance variables as desired using the getters and setters methods and call [runserver()](https://github.com/ag88/embtomcatwebdav/blob/99163bd8e5a90691da2f51351068a3677e32f102/src/main/java/io/github/ag88/embtomcatwebdav/WebDavServer.java#L185) or
 [runserverfork()](https://github.com/ag88/embtomcatwebdav/blob/99163bd8e5a90691da2f51351068a3677e32f102/src/main/java/io/github/ag88/embtomcatwebdav/WebDavServer.java#L336) method.
 
 v0.3.3 added runserverfork() method which lets apps embedding this to run the server in a standalone thread.
 By default, runserver() method blocks, apps embedding this can call runserverfork() instead.
-``runserverfork()`` method returns a [WebDAVServerThread](src/main/java/io/github/ag88/embtomcatwebdav/WebDAVServerThread.java) object. This is the thread the server is running on. You may want to keep it in an instance variable for shutdown later, e.g.
+``runserverfork()`` method returns a [WebDAVServerThread]https://github.com/ag88/embtomcatwebdav/blob/main/src/main/java/io/github/ag88/embtomcatwebdav/WebDAVServerThread.java)
+ object. This is the thread the server is running on. You may want to keep it in an instance variable for shutdown later, e.g.
 ```
 WebDavServer webdavserver = new WebDavServer();
 // this is the path/directory/folder served
