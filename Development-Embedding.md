@@ -22,7 +22,7 @@ object, setup all the instance variables as desired using the getters and setter
 
 v0.3.3 added runserverfork() method which lets apps embedding this to run the server in a standalone thread.
 By default, runserver() method blocks, apps embedding this can call runserverfork() instead.
-``runserverfork()`` method returns a [WebDAVServerThread]https://github.com/ag88/embtomcatwebdav/blob/main/src/main/java/io/github/ag88/embtomcatwebdav/WebDAVServerThread.java)
+``runserverfork()`` method returns a [WebDAVServerThread](https://github.com/ag88/embtomcatwebdav/blob/main/src/main/java/io/github/ag88/embtomcatwebdav/WebDAVServerThread.java)
  object. This is the thread the server is running on. You may want to keep it in an instance variable for shutdown later, e.g.
 ```
 WebDavServer webdavserver = new WebDavServer();
