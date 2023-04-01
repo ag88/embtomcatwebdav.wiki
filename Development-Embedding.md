@@ -312,7 +312,9 @@ INFO: Webdav servlet running at http://localhost:8082/webdav/
 
 With version v0.4.0, a refactored command line options and config properties processing engine is added, this makes it feasible for apps linking the library to add command line options and config properties in the same app.
 
-This section is an addition to the above section. Example as follows:
+This section is an addition to the above 
+[How to access properties from the config file specified by the -c configfile option](Development-Embedding#how-to-access-properties-from-the-config-file-specified-by-the--c-configfile-option)
+section. An example as follows:
 
 Create a class that extends ``io.github.ag88.embtomcatwebdav.opt.Opt``.
 
@@ -335,7 +337,9 @@ The option is identified by the name, the rest of the instance variables are inp
 [Commons CLI](https://commons.apache.org/proper/commons-cli/usage.html) to build an 
 [Option](https://commons.apache.org/proper/commons-cli/apidocs/org/apache/commons/cli/Option.html).
 
-The run() method as like the previous section's example is modified as follows:
+The run() method as like the 
+[previous section's](Development-Embedding#how-to-access-properties-from-the-config-file-specified-by-the--c-configfile-option)
+ example is modified as follows:
 ```
 public void run(String[] args) {
   WebDavServer dav = OptFactory.getInstance().getWebDAVserv();
