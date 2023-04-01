@@ -389,7 +389,7 @@ opt: myopt, value: hello_world
 ```
 
 The evaluated command line parameter values or property values is accessible in the [OptFactory](https://github.com/ag88/embtomcatwebdav/blob/main/src/main/java/io/github/ag88/embtomcatwebdav/opt/OptFactory.java) singleton object, 
-using the [getOpt()](https://github.com/ag88/embtomcatwebdav/blob/4f1190a06dcb5e1e226c21ebc2d3f63e2151ffe8/src/main/java/io/github/ag88/embtomcatwebdav/opt/OptFactory.java#L359) method, after [parseargs(String[] args)](https://github.com/ag88/embtomcatwebdav/blob/4f1190a06dcb5e1e226c21ebc2d3f63e2151ffe8/src/main/java/io/github/ag88/embtomcatwebdav/App.java#L101)
+using the [getOpt()](https://github.com/ag88/embtomcatwebdav/blob/4f1190a06dcb5e1e226c21ebc2d3f63e2151ffe8/src/main/java/io/github/ag88/embtomcatwebdav/opt/OptFactory.java#L359) method, after [parseargs(String[] args)](https://github.com/ag88/embtomcatwebdav/blob/4f1190a06dcb5e1e226c21ebc2d3f63e2151ffe8/src/main/java/io/github/ag88/embtomcatwebdav/App.java#L101) call.  
 The key used for retreval is the *name* instance variable as defined in the [Opt](https://github.com/ag88/embtomcatwebdav/blob/main/src/main/java/io/github/ag88/embtomcatwebdav/opt/Opt.java) object.
 e.g. 
 ```
