@@ -3,12 +3,12 @@
 ## Maven coordinates
 
 This is released to maven central.
-https://central.sonatype.com/artifact/io.github.ag88/embtomcatwebdav/0.6.2
+https://central.sonatype.com/artifact/io.github.ag88/embtomcatwebdav/0.8.0
 ```
 <dependency>
     <groupId>io.github.ag88</groupId>
     <artifactId>embtomcatwebdav</artifactId>
-    <version>0.6.2</version>
+    <version>0.8.0</version>
 </dependency>
 ```
 - v0.3.3 added runserverfork() method which lets apps embedding this to run the server in a standalone thread. By default, runserver() method blocks, apps embedding this can call runserverfork() instead.
@@ -37,6 +37,15 @@ https://central.sonatype.com/artifact/io.github.ag88/embtomcatwebdav/0.6.2
 - v0.6.2 usability updates for upload servlet:
   - added a link to upload section at the top, this help with long directory lists
     relieves from long scrolls to the bottom just for uploads
+- v0.8.0 major feature release:
+  - new upload servlet:
+  - migrated to Apache Velocity templates. This paves the way to user customizable templates for directory
+    lists. This provides a means to change/tweak the look and feel by editing the templates.
+    Currently, it isn't quite editable yet as it is bundled in the jar file. The features may become available
+    in subsequent versions which requires some codes refactoring.
+  - added download of multiple files as zip
+  - added filename filters
+
 
 ## Embedding
 
