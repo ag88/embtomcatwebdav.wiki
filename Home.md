@@ -2,6 +2,6 @@ Welcome to the embtomcatwebdav wiki!
 
 # Topics
 
-[Windows: using embtomcatwebdav in MS Windows](Windows-%E2%80%90-using-embtomcatwebdav-in-MS-Windows)
+[Windows: using embtomcatwebdav in MS Windows](2-Windows-:-using-embtomcatwebdav-in-MS-Windows)
 
-[Development-Embedding](Development-Embedding)
+[Development-Embedding](3-Development-Embedding)
