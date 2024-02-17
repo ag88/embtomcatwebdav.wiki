@@ -50,13 +50,18 @@ In the above example, you can then point your web browser on your remote device 
 a web page of the Upload servlet.
 
 Note that running this on a real network interface means that practically your files are accessible on this web page remotely. 
-And with the upload servlet it is possible to upload files into the directories accessible. Hence, secure it with authentication.
+And with the upload servlet, it is possible to upload files into the directories accessible. Hence, secure it with authentication.
 E.g. using the ``-u`` or ``--user`` option, that would make embtomcatwebdav prompt for a login with your specified user and password,
 and prevent unauthorized access. It is also recommended to use the -D (digest) option. These can be specified in a config file.
 Kindly review the main readme about this.
 
 The author is currently reviewing if improvements can be made in subsequent releases/versions that simplify running this on an
 actual network interface without having to find the interface *IP address* manually currently.
+
+For those who may be wondering if it is possible to use a *hostname*, the trouble is that the hostname has to be a valid DNS
+domain name, so that when the web browser access embtomcatwebdav, it would pass the *hostname* literally. And if that doesn't match
+config e.g. using -H host, you'd get a 404 not found error instead. This complication is simply because in our 'complicated' world,
+Apache Tomcat does *virtual hosting*, so that a single IP address can host a multitude of domain (host) names.
 
 
 
