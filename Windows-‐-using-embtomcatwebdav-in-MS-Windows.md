@@ -56,7 +56,7 @@ and prevent unauthorized access. It is also recommended to use the -D (digest) o
 Kindly review the main readme about this.
 
 The author is currently reviewing if improvements can be made in subsequent releases/versions that simplify running this on an
-actual network interface without having to do so manually currently.
+actual network interface without having to find the interface *IP address* manually currently.
 
 
 
