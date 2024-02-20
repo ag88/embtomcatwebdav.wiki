@@ -29,4 +29,4 @@ This can be changed by specifying it using the ``-P`` option or in the config fi
 
 ## Running embtomcatwebdav in Windows on an actual network interface
 
-To run embtomcatwebdav on actual network interface. Kindly use a [release jar](https://github.com/ag88/embtomcatwebdav/releases/latest) 0.8.1 or more later. And review the section on [Running embtomcatwebdav on an actual network interface](https://github.com/ag88/embtomcatwebdav#running-embtomcatwebdav-on-an-actual-network-interface)
+To run embtomcatwebdav on actual network interface. Kindly use a [release jar](https://github.com/ag88/embtomcatwebdav/releases/latest) 0.8.1 or later. And review the section on [Running embtomcatwebdav on an actual network interface](https://github.com/ag88/embtomcatwebdav#running-embtomcatwebdav-on-an-actual-network-interface)
