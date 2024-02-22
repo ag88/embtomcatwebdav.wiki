@@ -19,7 +19,7 @@ In the example below, running with ``-h`` which list the options available.
 
 To run the embtomcatwebdav literally, you can run it with
 
-```java -jar embtomcatwebdav-0.8.0.jar -U```
+```java -jar embtomcatwebdav-0.8.0.jar```
 
 ![running in a command prompt](https://github.com/ag88/embtomcatwebdav/blob/main/web/wiki/cmd2.png)
 
