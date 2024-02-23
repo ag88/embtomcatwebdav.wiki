@@ -27,6 +27,15 @@ In the above example, you can then point your web browser (e.g. Edge, Chrome etc
 of the Upload servlet. The files that you see in the directory on the web page should be the directory that you run embtomcatwebdav-0.8.0.jar from.
 This can be changed by specifying it using the ``-P`` option or in the config file, see the main readme page for the details.
 
+The normal way to stop that when running from a command prompt is simply to press control-c in
+the command prompt window.
+
+Note that you can normally run it by simply double clicking the icon. The trouble is that
+it seemed there is 'nothing', but that actually it is running. Point your web browser to
+``http://localhost:8080/webdav``, and you would see the upload servlet.
+
+To stop it after you simply 'double click' that, launch the task manager, right click on the task bar to find it. look for java binary or some such app that is running and kill it.
+
 ## Running embtomcatwebdav in Windows on an actual network interface
 
 To run embtomcatwebdav on actual network interface. Kindly use a [release jar](https://github.com/ag88/embtomcatwebdav/releases/latest) 0.8.1 or later. And review the main Readme in the section on [Running embtomcatwebdav on an actual network interface](https://github.com/ag88/embtomcatwebdav#running-embtomcatwebdav-on-an-actual-network-interface)
