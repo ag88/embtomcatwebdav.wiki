@@ -34,7 +34,8 @@ Note that you can normally run it by simply double clicking the icon. The troubl
 it seemed there is 'nothing', but that actually it is running. Point your web browser to
 ``http://localhost:8080/webdav``, and you would see the upload servlet.
 
-To stop it after you simply 'double click' that, launch the task manager, right click on the task bar to find it. look for java binary or some such app that is running and kill it.
+To stop it after you simply 'double click' that, launch the task manager, right click on the task bar to find it.
+In Task manager look for a process java binary or some such app matching it that is running and kill it.
 
 ## Running embtomcatwebdav in Windows on an actual network interface
 
