@@ -12,9 +12,9 @@ and a command prompt Window should open. Common commands for navigating around a
 
 After you navigated to the directory containing the downloaded release jar file, you can then run the embtomcatwebdav jar file using
 
-```java -jar embtomcatwebdav-0.8.2.jar```
+```java -jar embtomcatwebdav-0.8.2.jar -h ```
 
-In the example below, running with ``-h`` which list the options available.
+which list the options available.
 ![running in a command prompt](https://github.com/ag88/embtomcatwebdav/blob/main/web/wiki/cmd1.png)
 
 To run the embtomcatwebdav literally, you can run it with
