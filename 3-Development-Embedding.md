@@ -3,12 +3,12 @@
 ## Maven coordinates
 
 This is released to maven central.
-https://central.sonatype.com/artifact/io.github.ag88/embtomcatwebdav/0.9.2
+https://central.sonatype.com/artifact/io.github.ag88/embtomcatwebdav/1.0.0
 ```
 <dependency>
     <groupId>io.github.ag88</groupId>
     <artifactId>embtomcatwebdav</artifactId>
-    <version>0.9.2</version>
+    <version>1.0.0</version>
 </dependency>
 ```
 - v0.3.3 added runserverfork() method which lets apps embedding this to run the server in a standalone thread. By default, runserver() method blocks, apps embedding this can call runserverfork() instead.
@@ -61,6 +61,11 @@ https://central.sonatype.com/artifact/io.github.ag88/embtomcatwebdav/0.9.2
   - in prior release the filter in upload servlet is case sensitive, this is troublesome
     searching for files/patterns. This minor update makes it case insensitive, word
     searches matches regardless of case
+- v1.0.0 major feature release new QR Code Gui, scan QR code and connect !
+  - scan the QR Code with a mobile phone and connect to upload servlet !
+  - Added a 'setup wizard' that helps to configure embtomcatwebdav and get it up and running easily
+  - Gui configuration panels for the various server configuration
+  - it now uses a standard configuration file so that you can simply launch it and start uploading / downloading
 
 ## Embedding
 
