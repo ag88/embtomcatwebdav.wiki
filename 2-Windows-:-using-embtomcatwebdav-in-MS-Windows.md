@@ -1,11 +1,28 @@
 This page documents various guides for using *embtomcatwebdav* in MS Windows. 
 This guide is based on MS Windows 10 (home edition)
 
-Note that Java JDK >= 1.8 (Java 8 and above) needs to be installed prior.
+Note that Java / JDK >= 1.8 (Java 8 and above) is required, to be installed prior.
+e.g. from 
+- https://adoptium.net 
+- https://openjdk.org/
+- https://www.oracle.com/java/technologies/downloads/
+
+## QR Code Gui v1.0.0 and newer
+
+It is recommended to use version 1.0.0 and newer from [releases](https://github.com/ag88/embtomcatwebdav/releases/latest). That has a QR Code Gui and it makes it much easier to use and manage embtomcatwebdav in windows.
+
+## Runing embtomcatwebdav 
+
+
+After you have installed Java / JDK, download the jar file from [releases](https://github.com/ag88/embtomcatwebdav/releases/latest).
+
+You can normally run it by simply double clicking the jar file.
 
 ## Running embtomcatwebdav in the command line command prompt / shell
 
-Many (MS Windows) users are less familiar with working in a command prompt / shell. However, it is better to run embtomcatwebdav from the command prompt/shell as the options are specified on the prompt and logs are presented as text.
+If you use [embtomcatwebdav v1.0.0 and newer](https://github.com/ag88/embtomcatwebdav/releases/latest), it has a QR Code Gui and this is optional.
+
+Many (MS Windows) users are less familiar with working in a command prompt / shell. Running it from the command line provides a view of the running log in the command prompt window.
 
 To start the command prompt, click/goto [Start] menu and type or search for ``cmd``. Command Prompt should be offered as an option, select that
 and a command prompt Window should open. Common commands for navigating around are ``dir`` ``dir /w`` (list directory) and ``cd`` (change directory).
@@ -37,6 +54,3 @@ it seemed there is 'nothing', but that actually it is running. Point your web br
 To stop it after you simply 'double click' that, launch the task manager, right click on the task bar to find it.
 In Task manager look for a process java binary or some such app matching it that is running and kill it.
 
-## Running embtomcatwebdav in Windows on an actual network interface
-
-To run embtomcatwebdav on actual network interface. Kindly use a [release jar](https://github.com/ag88/embtomcatwebdav/releases/latest) 0.8.1 or later. And review the main Readme in the section on [Running embtomcatwebdav on an actual network interface](https://github.com/ag88/embtomcatwebdav#running-embtomcatwebdav-on-an-actual-network-interface)
