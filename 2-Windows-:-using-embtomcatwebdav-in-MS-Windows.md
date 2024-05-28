@@ -13,10 +13,13 @@ It is recommended to use version 1.0.0 and newer from [releases](https://github.
 
 ## Runing embtomcatwebdav 
 
-
 After you have installed Java / JDK, download the jar file from [releases](https://github.com/ag88/embtomcatwebdav/releases/latest).
 
 You can normally run it by simply double clicking the jar file.
+
+To stop/shutdown embtomcatwebdav, simply click the 'stop' icon on the toolbar, or select 'File > stop server and exit' from the menu.
+
+versions less than 1.0.0 do not have a Gui, in Windows to stop it after you simply 'double click' that, launch the task manager, right click on the task bar to find it. In Task manager look for a process java binary or some such app matching it that is running and kill it. 
 
 ## Running embtomcatwebdav in the command line command prompt / shell
 
