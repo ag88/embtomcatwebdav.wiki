@@ -10,6 +10,12 @@ https://www.oracle.com/java/technologies/downloads/
 The alternatives, e.g. OpenJDK from Adoptium
 https://adoptium.net/
 
+Microsoft's OpenJDK
+https://www.microsoft.com/openjdk
+
+OpenJDK
+https://openjdk.org/
+
 can be used to run **embtomcatwebdav**.
 
 Do use the full JDK (Java Development Kit) rather than the smaller 'JRE' (Java Runtime Environment) to run **embtomcatwebdav**.
