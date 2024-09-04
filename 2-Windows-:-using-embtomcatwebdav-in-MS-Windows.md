@@ -6,6 +6,8 @@ e.g. from
 - https://adoptium.net 
 - https://openjdk.org/
 - https://www.oracle.com/java/technologies/downloads/
+- https://www.microsoft.com/openjdk
+
 
 ## QR Code Gui v1.0.0 and newer
 
