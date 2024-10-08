@@ -30,6 +30,9 @@ WebDAV is capable of more features, but [Embtomcatwebdav](https://github.com/ag8
 
 [Embtomcatwebdav](https://github.com/ag88/embtomcatwebdav) supports WebDAV natively! 
 
+While using WebDAV, the URL is the same as the web based URL e.g.  
+``http://<host/ipaddr>:8080/files``
+
 Using WebDAV apps provides a richer / more complete feature set for file operations. And practically lets you access this 
 [Embtomcatwebdav](https://github.com/ag88/embtomcatwebdav) as a 'web folder' say from an 'explorer' / file manager style app.
 
