@@ -3,12 +3,12 @@
 ## Maven coordinates
 
 This is released to maven central.
-https://central.sonatype.com/artifact/io.github.ag88/embtomcatwebdav/1.0.0
+https://central.sonatype.com/artifact/io.github.ag88/embtomcatwebdav/1.1.0
 ```
 <dependency>
     <groupId>io.github.ag88</groupId>
     <artifactId>embtomcatwebdav</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
 </dependency>
 ```
 - v0.3.3 added runserverfork() method which lets apps embedding this to run the server in a standalone thread. By default, runserver() method blocks, apps embedding this can call runserverfork() instead.
@@ -66,6 +66,13 @@ https://central.sonatype.com/artifact/io.github.ag88/embtomcatwebdav/1.0.0
   - Added a 'setup wizard' that helps to configure embtomcatwebdav and get it up and running easily
   - Gui configuration panels for the various server configuration
   - it now uses a standard configuration file so that you can simply launch it and start uploading / downloading
+- v1.1.0 major feature release create dir/folder from web interface, urlprefix changed to /files instead of /webdav
+  - added createdir servlet, it is now possible to create a new dir/folder from the web interface
+  - the default urlprefix is now http://<host/ipaddr>:8080/files instead of /webdav.
+    This makes it easier to remember the url
+  - improvements in the gui, initial run now makes a better selection of the host address,
+    added a copy url to clipboard button
+
 
 ## Embedding
 
