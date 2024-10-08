@@ -31,7 +31,7 @@ WebDAV is capable of more features, but [Embtomcatwebdav](https://github.com/ag8
 [Embtomcatwebdav](https://github.com/ag88/embtomcatwebdav) supports WebDAV natively! 
 
 Using WebDAV apps provides a richer / more complete feature set for file operations. And practically lets you access this 
-**embtomcatwebdav** as a 'web folder' say from an 'explorer' / file manager style app.
+[WebDAV](https://en.wikipedia.org/wiki/WebDAV) as a 'web folder' say from an 'explorer' / file manager style app.
 
 Some known WebDAV apps for android include:
 
