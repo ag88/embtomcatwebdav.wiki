@@ -38,7 +38,7 @@ Some known WebDAV apps for android include:
 - Cx File explorer is another an Android file manager app that supports WebDAV
   https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer
 
-- Total commander with WebDAV add-on  
+- Total commander with WebDAV add-on:  
   Total commander is an Android file manager app.  
   https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander  
   To use WebDAV with it you need to install in addition its WebDAV plugin  
