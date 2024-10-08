@@ -35,7 +35,7 @@ Using WebDAV apps provides a richer / more complete feature set for file operati
 
 Some known WebDAV apps for Google Android devices (e.g. phones) include:
 
-- Cx File explorer is an Android file manager app that supports WebDAV
+- Cx File explorer is an Android file manager app that supports WebDAV  
   https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer
 
 - Total commander with WebDAV add-on:  
