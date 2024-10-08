@@ -25,7 +25,8 @@ Web searches for 'JDK', 'OpenJDK', e.g. Google, Bing etc may provide leads to ot
 
 ## Mobile (Android) WebDAV applications 
 
-[WebDAV](https://en.wikipedia.org/wiki/WebDAV) is a web (http) based protocol that turns a web server into a file server.
+[WebDAV](https://en.wikipedia.org/wiki/WebDAV) is a web (http) based protocol that turns a web server into a file server. 
+WebDAV is capable of more features, but [Embtomcatwebdav](https://github.com/ag88/embtomcatwebdav) mainly uses its file server features.
 
 [Embtomcatwebdav](https://github.com/ag88/embtomcatwebdav) supports WebDAV natively! 
 
